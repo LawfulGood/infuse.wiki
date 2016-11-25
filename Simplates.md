@@ -17,3 +17,7 @@ My favorite random number is <%= rand_num %>
 
 Simplates follow an easy format, pages are seperated by `:page` and the first two pages are Elixir code, anything after those two pages is a template. In the example above `require Logger` is executed once when the server is started, it's context is saved and whenever a user visits the page, it executes the second page. 
 
+## Simplate Negotiation
+Inside each template in a simplate, you can define a specific "mime type" that the page will be served with.
+
+-- Coming Soon --
