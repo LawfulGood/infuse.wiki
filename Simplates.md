@@ -1,10 +1,12 @@
 Simplates are a combined file format that describe how a page works. They're self inclusive so everything that page does is inside the simplate. For example, this simplate will Log some data to the terminal, and display a page with their favorite random number.
 
 ``` elixir
+# Once
 require Logger
 
 :page
 
+# Every
 Logger.info("Page loaded")
 rand_num = :rand.uniform(10)
 
@@ -12,3 +14,6 @@ rand_num = :rand.uniform(10)
 
 My favorite random number is <%= rand_num %>
 ```
+
+Simplates follow an easy format, pages are seperated by `:page` and the first two pages are Elixir code, anything after those two pages is a template. In the example above `require Logger` is executed once when the server is started, it's context is saved and whenever a user visits the page, it executes the second page. 
+
