@@ -4,18 +4,18 @@ Simplates are a combined file format that describe how a page works. They're sel
 # Once
 require Logger
 
-:page
+[----]
 
 # Every
 Logger.info("Page loaded")
 rand_num = :rand.uniform(10)
 
-:page
+[----]
 
 My favorite random number is <%= rand_num %>
 ```
 
-Simplates follow an easy format, pages are seperated by `:page` and the first two pages are Elixir code, anything after those two pages is a template. In the example above `require Logger` is executed once when the server is started, it's context is saved and whenever a user visits the page, it executes the second page. 
+Simplates follow an easy format, pages are seperated by `[----]` and the first two pages are Elixir code, anything after those two pages is a template. In the example above `require Logger` is executed once when the server is started, it's context is saved and whenever a user visits the page, it executes the second page. 
 
 ## File Extension
 Simplates normally have a .spt extension, 
