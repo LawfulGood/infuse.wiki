@@ -1,0 +1,1 @@
+Infuse takes advantage of the proven [Plug](https://github.com/elixir-lang/plug) and [Cowboy](https://github.com/ninenines/cowboy) for serving up requests and routing. 
